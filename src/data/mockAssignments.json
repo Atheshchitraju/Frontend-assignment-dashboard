@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "title": "React Basics",
+    "dueDate": "2025-11-05",
+    "driveLink": "https://drive.google.com/example",
+    "assignedTo": ["S001", "S002"],
+    "submissions": {}
+  }
+]
