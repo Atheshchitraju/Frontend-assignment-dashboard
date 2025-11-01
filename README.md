@@ -1,6 +1,6 @@
 # 🎓 Assignment & Review Dashboard
 
-A responsive **React + TailwindCSS** student-assignment management dashboard supporting two roles — **Students** and **Admins**.
+A responsive React + Tailwind dashboard for managing student assignments. Students can view tasks, confirm submissions via a two-step flow, and track progress. Admins can create assignments, attach Drive links, and monitor student submissions with visual progress bars using localStorage.
 
 ## 🚀 Features
 - Register/Login (Role-based)
